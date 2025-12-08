@@ -45,7 +45,7 @@ export default function Footer() {
           ©
           {new Date().getFullYear()}
           {' '}
-          • Designed & Built with ❤️ by EHs
+          • Designed & Built with ❤️ by EH
         </p>
       </div>
     </footer>

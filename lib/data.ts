@@ -74,7 +74,7 @@ export const projectsData = [
             'A website developed for a subsidized housing company in Rio Grande do Sul, Brazil, to facilitate the management and distribution of social housing under the Minha Casa Minha Vida program. The platform streamlines the application process for low-income families seeking affordable housing solutions.',
     image: '/works/mcmv.webp?height=600&width=800',
     link: 'https://minhacasaminhavidars.com.br',
-    tags: ['TypeScript', 'React', 'Node.js'],
+    tags: ['TypeScript', 'React', 'Node.js', 'Form Control', 'Google Ads', 'Google Analytics'],
   },
   {
     id: 5,
@@ -83,7 +83,7 @@ export const projectsData = [
             'Modern real estate company website for Capital Cia Imobiliaria in Brazil, showcasing property listings, services, and company information with a user-friendly interface and responsive design. Data is dynamically fetched from the company\'s CRM system I developed to ensure up-to-date property information.',
     image: '/works/capital.webp?height=600&width=800',
     link: 'https://capitalciaimobiliaria.com.br',
-    tags: ['TypeScript', 'React', 'Node.js'],
+    tags: ['TypeScript', 'React', 'Node.js', 'Form Control', 'Google Ads', 'Google Analytics'],
   },
   {
     id: 6,
@@ -92,7 +92,7 @@ export const projectsData = [
             'A self-hostable, end-to-end encrypted file vault powered by passkeys and WebAuthn for secure authentication. It allows users to safely store and manage their files with robust encryption and modern security protocols.',
     image: '/works/vault.webp?height=600&width=800',
     link: 'https://github.com/eduardohartz/vault',
-    tags: ['TypeScript', 'React', 'Node.js'],
+    tags: ['TypeScript', 'React', 'Node.js', 'Prisma', 'PostgreSQL', 'Tailwind CSS', 'WebAuthn', 'Pseudo-Random Function'],
   },
 ]
 

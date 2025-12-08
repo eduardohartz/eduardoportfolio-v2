@@ -4,7 +4,7 @@ export const siteData = {
   lastName: 'HARTZ',
   tagline: 'Hi! I\'m a student developer. Learn more about my work and skills below.',
   logo: '/logo.png',
-  contactApi: 'https://example.com',
+  contactApi: 'https://example.com', // will add in future
 }
 
 export const aboutData = {
@@ -20,7 +20,7 @@ export const aboutData = {
   details: {
     location: 'Issaquah, Washington',
     experience: '5+ Years',
-    email: 'me@eduardohartz.com',
+    email: 'me@eduardohartz.dev',
     availability: 'Freelance',
   },
 }
@@ -99,8 +99,8 @@ export const projectsData = [
 export const socialLinks = {
   github: 'https://github.com/eduardohartz',
   linkedin: 'https://linkedin.com/in/eduardohartz',
-  email: 'mailto:me@eduardohartz.com',
-  dash: 'https://control.eduardohartz.com',
+  email: 'mailto:me@eduardohartz.dev',
+  dash: 'https://control.eduardohartz.dev',
 }
 
 export const navLinks = [

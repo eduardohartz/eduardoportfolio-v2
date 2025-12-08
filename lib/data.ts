@@ -38,6 +38,12 @@ export const skillsData = [
   { name: 'Git', icon: '/icons/git.svg' },
   { name: 'Docker', icon: '/icons/docker.svg' },
   { name: 'Linux', icon: '/icons/linux.svg' },
+  { name: 'AWS', icon: '/icons/aws.svg' },
+  { name: 'Azure', icon: '/icons/azure.svg' },
+  { name: 'Cloudflare', icon: '/icons/cloudflare.svg' },
+  { name: 'Google Ads', icon: '/icons/gads.svg' },
+  { name: 'Wordpress', icon: '/icons/wordpress.svg' },
+  { name: 'Active Directory', icon: '/icons/ad.svg' },
 ]
 
 export const projectsData = [
